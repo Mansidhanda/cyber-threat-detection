@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Detection Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Detection Result</h2>
+
+<h3>{{ prediction }}</h3>
+
+<p>Confidence: {{ confidence }}%</p>
+
+<a href="/">Check Another Traffic</a>
+
+</div>
+
+</body>
+</html>

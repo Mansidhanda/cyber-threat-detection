@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cyber Threat Detection</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='styles.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+
+        <h1>CYBER THREAT DETECTION</h1>
+
+        <p class="subtitle">
+            AI Powered Network Security Analyzer
+        </p>
+
+        <form action="/predict" method="post">
+
+            <label>Flow Duration</label>
+            <input type="number" name="flow_duration" required>
+
+            <label>Total Forward Packets</label>
+            <input type="number" name="fwd_packets" required>
+
+            <label>Total Backward Packets</label>
+            <input type="number" name="bwd_packets" required>
+
+            <label>Total Length of Forward Packets</label>
+            <input type="number" name="fwd_length" required>
+
+            <label>Forward Packet Length Max</label>
+            <input type="number" name="fwd_max" required>
+
+            <label>Idle Mean</label>
+            <input type="number" name="idle_mean" required>
+
+            <button type="submit">
+                DETECT THREAT
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
